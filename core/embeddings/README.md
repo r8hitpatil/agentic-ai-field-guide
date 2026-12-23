@@ -1,4 +1,4 @@
-# What is Embeddings?
+# What are Embeddings?
 
 > Turning words, pictures or other things into **lists of numbers that capture meaning**.
 
